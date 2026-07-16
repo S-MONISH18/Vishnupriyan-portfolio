@@ -1,0 +1,172 @@
+{
+  "prompt": "Design a premium personal portfolio website for an Electronics and Communication Engineering (ECE) student specializing in Embedded Systems, IoT, PCB Design, and Hardware Innovation. The entire UI should resemble a futuristic embedded system dashboard with PCB circuit traces, glowing connection lines, digital signal animations, oscilloscope waves, and microcontroller-inspired components. Use a modern dark theme with neon cyan, electric blue, emerald green, and subtle orange highlights. The design should feel like a professional engineering interface rather than a normal portfolio.",
+  "style": {
+    "theme": "Cyber Tech Engineering",
+    "colors": {
+      "background": "#050816",
+      "primary": "#00F5FF",
+      "secondary": "#0EA5E9",
+      "accent": "#22C55E",
+      "highlight": "#F97316",
+      "text": "#F8FAFC"
+    },
+    "fonts": {
+      "heading": "Space Grotesk",
+      "body": "Inter",
+      "code": "JetBrains Mono"
+    },
+    "effects": [
+      "Glassmorphism",
+      "Soft Glow",
+      "PCB Circuit Pattern",
+      "Animated Grid",
+      "Digital Noise",
+      "Gradient Borders",
+      "Neon Icons"
+    ]
+  },
+  "layout": {
+    "type": "Single Page",
+    "responsive": true,
+    "navigation": [
+      "Home",
+      "About",
+      "Skills",
+      "Projects",
+      "Experience",
+      "Achievements",
+      "Publications",
+      "Gallery",
+      "Contact"
+    ]
+  },
+  "sections": [
+    {
+      "name": "Hero",
+      "design": "Split layout with engineer portrait on left and animated PCB board on right. Floating microcontroller chips, IoT nodes, signal waves and glowing connection paths.",
+      "content": [
+        "Name",
+        "Electronics & Communication Engineer",
+        "Embedded Systems Developer",
+        "IoT Innovator",
+        "Patent Holder",
+        "Download Resume Button",
+        "GitHub Button",
+        "LinkedIn Button",
+        "Contact Button"
+      ]
+    },
+    {
+      "name": "About",
+      "design": "Digital profile card styled like a hardware datasheet with animated specifications.",
+      "content": [
+        "Career Objective",
+        "Education Timeline",
+        "Current CGPA",
+        "Department",
+        "Minor in IoT"
+      ]
+    },
+    {
+      "name": "Technical Skills",
+      "design": "Interactive motherboard layout where each component represents a skill.",
+      "categories": [
+        "Embedded C",
+        "C Programming",
+        "Java",
+        "Arduino",
+        "IoT",
+        "PCB Design",
+        "KiCad",
+        "Proteus",
+        "ThingSpeak",
+        "UART",
+        "I2C",
+        "Hardware Debugging"
+      ]
+    },
+    {
+      "name": "Projects",
+      "design": "Project cards designed as embedded hardware modules with PCB edges.",
+      "cards": [
+        "HillSmart Farming System",
+        "Smart LPG Detection",
+        "Hairpin Bend Automation",
+        "Boundary Rope Detection"
+      ]
+    },
+    {
+      "name": "Experience",
+      "design": "Timeline designed like a PCB signal path.",
+      "content": [
+        "Embedded Systems Internship",
+        "SMT Fabrication Internship"
+      ]
+    },
+    {
+      "name": "Achievements",
+      "design": "Award dashboard with glowing achievement badges.",
+      "items": [
+        "IIT Madras Hackathon Finalist",
+        "₹50,000 Funding",
+        "Project Expo Winner",
+        "Patent Published"
+      ]
+    },
+    {
+      "name": "Publications",
+      "design": "Patent card with official document styling."
+    },
+    {
+      "name": "Gallery",
+      "design": "Engineering laboratory showcase with project photos, PCB images and prototype gallery."
+    },
+    {
+      "name": "Contact",
+      "design": "Futuristic terminal interface with glowing input fields and animated send button."
+    }
+  ],
+  "animations": [
+    "Moving PCB traces",
+    "Signal pulse effects",
+    "Oscilloscope waveform",
+    "Microchip glow",
+    "Hover lighting",
+    "Smooth page transitions",
+    "3D card tilt",
+    "Floating IoT nodes"
+  ],
+  "background": {
+    "elements": [
+      "PCB traces",
+      "Circuit board texture",
+      "Hexagonal grid",
+      "Digital particles",
+      "Binary rain",
+      "Microcontroller outline",
+      "Electronic schematic"
+    ]
+  },
+  "icons": [
+    "Microcontroller",
+    "Arduino",
+    "PCB",
+    "IoT",
+    "Sensor",
+    "Oscilloscope",
+    "Satellite",
+    "WiFi",
+    "CPU",
+    "Circuit",
+    "Patent",
+    "Hackathon Trophy"
+  ],
+  "ui": {
+    "buttons": "Rounded futuristic glass buttons with neon border glow",
+    "cards": "Glassmorphism with PCB-inspired edges",
+    "progress": "Animated circular skill meters",
+    "timeline": "Signal-flow animation",
+    "hover": "Neon pulse effect"
+  },
+  "overall_feel": "Apple-level premium design mixed with Tesla engineering aesthetics, Iron Man HUD interface, PCB motherboard visuals, and modern embedded systems dashboard. The portfolio should immediately communicate innovation, electronics engineering, embedded systems expertise, IoT development, and hardware prototyping."
+}

@@ -1,0 +1,200 @@
+{
+  "type": "portfolio",
+  "title": "Personal Portfolio for Electronics & Communication Engineering Student",
+  "prompt": "Create a premium futuristic personal portfolio website for an Electronics and Communication Engineering (ECE) student specializing in Embedded Systems, IoT, PCB Design, and Hardware Innovation. The design should look like an advanced embedded systems dashboard with PCB-inspired backgrounds, glowing circuit traces, oscilloscope animations, and modern glassmorphism. The portfolio should be highly interactive, responsive, visually stunning, and suitable for campus placements, internships, and engineering recruiters.",
+  "theme": {
+    "mode": "Dark",
+    "style": "Cyber Tech",
+    "colors": {
+      "background": "#050816",
+      "surface": "#111827",
+      "primary": "#00F5FF",
+      "secondary": "#3B82F6",
+      "accent": "#22C55E",
+      "warning": "#F97316",
+      "text": "#F8FAFC"
+    },
+    "fonts": {
+      "heading": "Space Grotesk",
+      "body": "Inter",
+      "code": "JetBrains Mono"
+    }
+  },
+  "layout": {
+    "responsive": true,
+    "navigation": [
+      "Home",
+      "About",
+      "Education",
+      "Skills",
+      "Projects",
+      "Experience",
+      "Achievements",
+      "Patent",
+      "Leadership",
+      "Contact"
+    ]
+  },
+  "hero": {
+    "headline": "Vishnupriyan V",
+    "subtitle": "Electronics & Communication Engineer | Embedded Systems | IoT | PCB Design",
+    "cta": [
+      "View Projects",
+      "Download Resume",
+      "Contact Me"
+    ],
+    "background": "Animated PCB circuit board with glowing electronic signal lines and floating microcontroller components."
+  },
+  "sections": [
+    {
+      "name": "About Me",
+      "description": "Professional introduction with education timeline and career objective displayed as a futuristic digital profile."
+    },
+    {
+      "name": "Education",
+      "layout": "Vertical timeline",
+      "items": [
+        "B.E Electronics and Communication Engineering",
+        "Minor in Internet of Things",
+        "CGPA",
+        "Higher Secondary"
+      ]
+    },
+    {
+      "name": "Technical Skills",
+      "layout": "Interactive motherboard visualization",
+      "categories": [
+        "Programming",
+        "Embedded Systems",
+        "IoT",
+        "PCB Design",
+        "Hardware",
+        "Tools"
+      ]
+    },
+    {
+      "name": "Projects",
+      "layout": "Premium project cards",
+      "cards": [
+        {
+          "title": "HillSmart Farming System",
+          "tags": [
+            "IoT",
+            "Embedded",
+            "Automation"
+          ]
+        },
+        {
+          "title": "Smart LPG Gas Leakage Detection",
+          "tags": [
+            "Embedded",
+            "Safety",
+            "Patent"
+          ]
+        },
+        {
+          "title": "Hairpin Bend Signal Automation",
+          "tags": [
+            "Traffic",
+            "Sensors",
+            "Automation"
+          ]
+        },
+        {
+          "title": "Cricket Boundary Rope Detection",
+          "tags": [
+            "Sensors",
+            "Embedded",
+            "Sports Technology"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Internships",
+      "layout": "Timeline",
+      "items": [
+        "Embedded Systems Intern",
+        "SMT Fabrication Intern"
+      ]
+    },
+    {
+      "name": "Achievements",
+      "layout": "Award cards",
+      "items": [
+        "IIT Madras Hackathon Finalist",
+        "₹50,000 Idea-to-Impact Funding",
+        "Project Expo Winner",
+        "Published Patent"
+      ]
+    },
+    {
+      "name": "Patent",
+      "layout": "Featured spotlight card with certificate-inspired design."
+    },
+    {
+      "name": "Leadership & Activities",
+      "layout": "Modern timeline",
+      "items": [
+        "IEEE Member",
+        "IETE Member",
+        "NSS Volunteer",
+        "Tree Plantation Club"
+      ]
+    },
+    {
+      "name": "Contact",
+      "layout": "Modern contact form with social links and map."
+    }
+  ],
+  "animations": [
+    "PCB signal pulse animation",
+    "Circuit tracing effect",
+    "Hover glow",
+    "Glass card tilt",
+    "Smooth scrolling",
+    "Fade-up sections",
+    "Progress bars",
+    "Floating particles",
+    "Typing animation"
+  ],
+  "background": {
+    "elements": [
+      "PCB traces",
+      "Circuit board pattern",
+      "Oscilloscope wave",
+      "Microchip outlines",
+      "Digital grid",
+      "Binary particles"
+    ]
+  },
+  "icons": [
+    "Microcontroller",
+    "Arduino",
+    "PCB",
+    "IoT",
+    "WiFi",
+    "CPU",
+    "Sensor",
+    "Patent",
+    "Award",
+    "Graduation",
+    "Hackathon"
+  ],
+  "design": {
+    "style": "Apple meets Iron Man HUD meets Tesla Engineering",
+    "borderRadius": "16px",
+    "glassmorphism": true,
+    "softShadows": true,
+    "gradientBorders": true,
+    "premiumSpacing": true
+  },
+  "pages": [
+    "Landing",
+    "Projects Details",
+    "Resume",
+    "Certificates",
+    "Contact"
+  ],
+  "goal": "Create a world-class engineering portfolio that immediately conveys expertise in Embedded Systems, Electronics, IoT, Hardware Design, PCB Development, and Innovation while remaining modern, professional, recruiter-friendly, and visually memorable."
+}
